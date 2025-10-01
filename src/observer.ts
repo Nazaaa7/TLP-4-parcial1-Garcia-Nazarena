@@ -1,7 +1,7 @@
 export interface IObserver { 
   update(estado: string, equipo: string): void; 
 }
-
+  
 export interface ISubject { 
   agregarObservador(observer: IObserver): void; 
   cambiarEstado(estado: string): void; 
